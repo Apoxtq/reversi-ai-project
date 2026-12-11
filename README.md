@@ -2,7 +2,6 @@
 
 > **COMP390 Honours Year Project (2025–26)**  
 > **Student**: Tianqixing  
-> **Student ID**: 201821852
 
 ---
 
